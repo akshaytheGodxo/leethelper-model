@@ -1,0 +1,216 @@
+user_id,topic,solved_easy,solved_medium,solved_hard,total_problems,solved,accuracy,avg_accept_rate,weak_topic
+user1,Array,13,12,4,305,29,9.51,50.51,1
+user1,Backtracking,0,2,1,66,3,4.55,47.77,1
+user1,Binary Indexed Tree,0,0,1,7,1,14.29,27.1,1
+user1,Binary Search,6,3,4,102,13,12.75,44.43,1
+user1,Binary Search Tree,0,0,0,5,0,0.0,0.0,1
+user1,Bit Manipulation,2,1,0,55,3,5.45,68.2,1
+user1,Brainteaser,0,2,0,7,2,28.57,40.55,1
+user1,Breadth-first Search,0,4,2,88,6,6.82,47.15,1
+user1,Depth-first Search,0,6,0,155,6,3.87,55.57,1
+user1,Dequeue,0,0,0,5,0,0.0,0.0,1
+user1,Design,1,4,1,62,6,9.68,50.12,1
+user1,Divide and Conquer,0,1,2,20,3,15.0,41.8,1
+user1,Dynamic Programming,0,11,12,248,23,9.27,49.21,1
+user1,Geometry,0,0,1,8,1,12.5,35.5,1
+user1,Graph,0,5,1,59,6,10.17,46.45,1
+user1,Greedy,2,11,4,149,17,11.41,50.46,1
+user1,Hash Table,3,5,0,144,8,5.56,57.75,1
+user1,Heap,0,3,2,45,5,11.11,48.22,1
+user1,Line Sweep,0,0,0,6,0,0.0,0.0,1
+user1,Linked List,1,0,1,43,2,4.65,42.4,1
+user1,Math,4,6,2,192,12,6.25,47.19,1
+user1,Meet in the Middle,0,0,0,1,0,0.0,0.0,1
+user1,Memoization,0,0,0,1,0,0.0,0.0,1
+user1,Minimax,0,0,1,8,1,12.5,46.4,1
+user1,OOP,0,0,0,1,0,0.0,0.0,1
+user1,Ordered Map,0,1,1,14,2,14.29,45.85,1
+user1,Queue,0,1,0,12,1,8.33,63.9,1
+user1,Random,0,0,0,6,0,0.0,0.0,1
+user1,Recursion,0,1,0,38,1,2.63,64.3,1
+user1,Rejection Sampling,0,0,0,2,0,0.0,0.0,1
+user1,Reservoir Sampling,0,0,0,2,0,0.0,0.0,1
+user1,Rolling Hash,0,0,1,4,1,25.0,59.5,1
+user1,Segment Tree,0,0,3,16,3,18.75,42.7,1
+user1,Sliding Window,0,1,2,27,3,11.11,46.77,1
+user1,Sort,3,2,1,76,6,7.89,60.07,1
+user1,Stack,1,3,0,64,4,6.25,52.03,1
+user1,String,7,5,2,221,14,6.33,55.93,1
+user1,Suffix Array,0,0,0,4,0,0.0,0.0,1
+user1,Topological Sort,0,0,0,6,0,0.0,0.0,1
+user1,Tree,2,11,0,156,13,8.33,62.08,1
+user1,Trie,0,2,0,21,2,9.52,54.75,1
+user1,Two Pointers,1,6,0,74,7,9.46,42.07,1
+user1,Union Find,0,2,1,37,3,8.11,43.9,1
+user2,Array,18,29,3,305,50,16.39,54.41,1
+user2,Backtracking,0,10,3,66,13,19.7,52.62,1
+user2,Binary Indexed Tree,0,0,1,7,1,14.29,38.1,1
+user2,Binary Search,3,6,7,102,16,15.69,43.04,1
+user2,Binary Search Tree,0,1,0,5,1,20.0,67.6,1
+user2,Bit Manipulation,4,4,3,55,11,20.0,54.68,1
+user2,Brainteaser,0,1,0,7,1,14.29,45.4,1
+user2,Breadth-first Search,0,12,5,88,17,19.32,53.42,1
+user2,Depth-first Search,1,21,4,155,26,16.77,54.86,1
+user2,Dequeue,0,0,0,5,0,0.0,0.0,1
+user2,Design,3,5,1,62,9,14.52,56.67,1
+user2,Divide and Conquer,0,1,2,20,3,15.0,53.9,1
+user2,Dynamic Programming,2,21,16,248,39,15.73,46.74,1
+user2,Geometry,0,0,2,8,2,25.0,36.05,1
+user2,Graph,0,11,2,59,13,22.03,48.77,1
+user2,Greedy,3,14,2,149,19,12.75,52.42,1
+user2,Hash Table,7,16,4,144,27,18.75,54.1,1
+user2,Heap,1,5,1,45,7,15.56,51.7,1
+user2,Line Sweep,0,0,0,6,0,0.0,0.0,1
+user2,Linked List,0,3,0,43,3,6.98,51.93,1
+user2,Math,8,17,8,192,33,17.19,52.38,1
+user2,Meet in the Middle,0,0,0,1,0,0.0,0.0,1
+user2,Memoization,0,0,0,1,0,0.0,0.0,1
+user2,Minimax,0,1,1,8,2,25.0,32.25,1
+user2,OOP,0,1,0,1,1,100.0,79.4,0
+user2,Ordered Map,0,1,1,14,2,14.29,40.15,1
+user2,Queue,1,1,1,12,3,25.0,52.87,1
+user2,Random,0,1,1,6,2,33.33,35.45,1
+user2,Recursion,2,3,0,38,5,13.16,58.26,1
+user2,Rejection Sampling,0,0,0,2,0,0.0,0.0,1
+user2,Reservoir Sampling,0,0,0,2,0,0.0,0.0,1
+user2,Rolling Hash,0,0,0,4,0,0.0,0.0,1
+user2,Segment Tree,0,0,1,16,1,6.25,38.1,1
+user2,Sliding Window,0,4,2,27,6,22.22,51.28,1
+user2,Sort,4,5,2,76,11,14.47,56.46,1
+user2,Stack,2,3,0,64,5,7.81,52.48,1
+user2,String,9,23,4,221,36,16.29,49.81,1
+user2,Suffix Array,0,0,0,4,0,0.0,0.0,1
+user2,Topological Sort,0,0,0,6,0,0.0,0.0,1
+user2,Tree,4,14,1,156,19,12.18,57.15,1
+user2,Trie,0,2,1,21,3,14.29,50.47,1
+user2,Two Pointers,4,9,1,74,14,18.92,51.1,1
+user2,Union Find,0,6,1,37,7,18.92,52.44,1
+user3,Array,4,16,0,305,20,6.56,57.14,1
+user3,Backtracking,0,3,2,66,5,7.58,43.16,1
+user3,Binary Indexed Tree,0,0,0,7,0,0.0,0.0,1
+user3,Binary Search,1,6,2,102,9,8.82,51.17,1
+user3,Binary Search Tree,0,1,0,5,1,20.0,59.8,1
+user3,Bit Manipulation,1,5,1,55,7,12.73,57.57,1
+user3,Brainteaser,0,0,0,7,0,0.0,0.0,1
+user3,Breadth-first Search,0,5,1,88,6,6.82,47.12,1
+user3,Depth-first Search,1,9,3,155,13,8.39,51.86,1
+user3,Dequeue,0,0,0,5,0,0.0,0.0,1
+user3,Design,0,1,0,62,1,1.61,58.4,1
+user3,Divide and Conquer,0,1,0,20,1,5.0,45.3,1
+user3,Dynamic Programming,1,9,10,248,20,8.06,46.58,1
+user3,Geometry,0,0,1,8,1,12.5,36.6,1
+user3,Graph,0,3,1,59,4,6.78,53.88,1
+user3,Greedy,0,6,4,149,10,6.71,46.17,1
+user3,Hash Table,3,4,1,144,8,5.56,53.24,1
+user3,Heap,0,3,0,45,3,6.67,43.43,1
+user3,Line Sweep,0,0,0,6,0,0.0,0.0,1
+user3,Linked List,1,5,0,43,6,13.95,60.88,1
+user3,Math,1,8,5,192,14,7.29,46.76,1
+user3,Meet in the Middle,0,0,0,1,0,0.0,0.0,1
+user3,Memoization,0,0,0,1,0,0.0,0.0,1
+user3,Minimax,0,0,0,8,0,0.0,0.0,1
+user3,OOP,0,0,0,1,0,0.0,0.0,1
+user3,Ordered Map,0,0,0,14,0,0.0,0.0,1
+user3,Queue,0,1,0,12,1,8.33,45.5,1
+user3,Random,0,1,0,6,1,16.67,44.7,1
+user3,Recursion,0,2,0,38,2,5.26,52.45,1
+user3,Rejection Sampling,0,0,0,2,0,0.0,0.0,1
+user3,Reservoir Sampling,0,0,0,2,0,0.0,0.0,1
+user3,Rolling Hash,0,0,0,4,0,0.0,0.0,1
+user3,Segment Tree,0,0,0,16,0,0.0,0.0,1
+user3,Sliding Window,0,3,2,27,5,18.52,47.56,1
+user3,Sort,1,5,1,76,7,9.21,56.43,1
+user3,Stack,0,3,2,64,5,7.81,38.06,1
+user3,String,3,9,2,221,14,6.33,49.81,1
+user3,Suffix Array,0,0,0,4,0,0.0,0.0,1
+user3,Topological Sort,0,0,0,6,0,0.0,0.0,1
+user3,Tree,2,5,0,156,7,4.49,55.93,1
+user3,Trie,0,1,0,21,1,4.76,57.6,1
+user3,Two Pointers,0,4,0,74,4,5.41,46.25,1
+user3,Union Find,0,1,0,37,1,2.7,59.6,1
+user4,Array,40,44,6,305,90,29.51,55.37,1
+user4,Backtracking,1,10,5,66,16,24.24,50.74,1
+user4,Binary Indexed Tree,0,1,2,7,3,42.86,33.5,1
+user4,Binary Search,9,12,9,102,30,29.41,45.88,1
+user4,Binary Search Tree,0,1,0,5,1,20.0,82.5,1
+user4,Bit Manipulation,5,6,1,55,12,21.82,54.29,1
+user4,Brainteaser,0,2,0,7,2,28.57,49.3,1
+user4,Breadth-first Search,0,12,7,88,19,21.59,50.33,1
+user4,Depth-first Search,2,17,12,155,31,20.0,56.7,1
+user4,Dequeue,0,1,0,5,1,20.0,77.9,1
+user4,Design,2,10,3,62,15,24.19,52.41,1
+user4,Divide and Conquer,1,1,4,20,6,30.0,43.18,1
+user4,Dynamic Programming,2,36,37,248,75,30.24,47.9,1
+user4,Geometry,1,0,0,8,1,12.5,43.2,1
+user4,Graph,0,10,3,59,13,22.03,46.99,1
+user4,Greedy,5,17,7,149,29,19.46,47.37,1
+user4,Hash Table,15,21,4,144,40,27.78,54.04,1
+user4,Heap,0,2,6,45,8,17.78,43.62,1
+user4,Line Sweep,0,0,0,6,0,0.0,0.0,1
+user4,Linked List,1,2,0,43,3,6.98,44.8,1
+user4,Math,15,17,14,192,46,23.96,48.99,1
+user4,Meet in the Middle,0,0,1,1,1,100.0,35.7,0
+user4,Memoization,0,0,0,1,0,0.0,0.0,1
+user4,Minimax,0,1,1,8,2,25.0,47.7,1
+user4,OOP,0,1,0,1,1,100.0,79.4,0
+user4,Ordered Map,0,2,3,14,5,35.71,40.44,1
+user4,Queue,1,3,1,12,5,41.67,48.18,1
+user4,Random,0,1,0,6,1,16.67,39.1,1
+user4,Recursion,1,5,1,38,7,18.42,63.93,1
+user4,Rejection Sampling,0,0,0,2,0,0.0,0.0,1
+user4,Reservoir Sampling,0,1,0,2,1,50.0,58.3,0
+user4,Rolling Hash,0,0,1,4,1,25.0,49.7,1
+user4,Segment Tree,0,1,4,16,5,31.25,37.58,1
+user4,Sliding Window,0,5,5,27,10,37.04,46.84,1
+user4,Sort,8,10,2,76,20,26.32,59.21,1
+user4,Stack,3,8,2,64,13,20.31,50.29,1
+user4,String,21,33,10,221,64,28.96,53.43,1
+user4,Suffix Array,0,0,1,4,1,25.0,31.4,1
+user4,Topological Sort,0,1,0,6,1,16.67,23.7,1
+user4,Tree,7,23,3,156,33,21.15,61.64,1
+user4,Trie,0,2,3,21,5,23.81,46.54,1
+user4,Two Pointers,7,8,2,74,17,22.97,51.88,1
+user4,Union Find,0,5,7,37,12,32.43,49.92,1
+user5,Array,26,30,5,305,61,20.0,53.55,1
+user5,Backtracking,1,5,5,66,11,16.67,47.85,1
+user5,Binary Indexed Tree,0,0,1,7,1,14.29,36.6,1
+user5,Binary Search,5,15,6,102,26,25.49,48.2,1
+user5,Binary Search Tree,0,0,0,5,0,0.0,0.0,1
+user5,Bit Manipulation,4,4,0,55,8,14.55,58.7,1
+user5,Brainteaser,1,0,0,7,1,14.29,43.3,1
+user5,Breadth-first Search,1,12,9,88,22,25.0,48.01,1
+user5,Depth-first Search,6,23,12,155,41,26.45,53.83,1
+user5,Dequeue,0,1,1,5,2,40.0,48.3,1
+user5,Design,2,8,4,62,14,22.58,48.26,1
+user5,Divide and Conquer,0,2,4,20,6,30.0,48.6,1
+user5,Dynamic Programming,1,31,35,248,67,27.02,44.37,1
+user5,Geometry,0,0,1,8,1,12.5,36.6,1
+user5,Graph,0,10,3,59,13,22.03,51.73,1
+user5,Greedy,3,23,9,149,35,23.49,53.01,1
+user5,Hash Table,9,15,5,144,29,20.14,52.61,1
+user5,Heap,0,2,5,45,7,15.56,45.41,1
+user5,Line Sweep,0,0,2,6,2,33.33,33.95,1
+user5,Linked List,2,2,0,43,4,9.3,54.22,1
+user5,Math,7,23,12,192,42,21.88,44.85,1
+user5,Meet in the Middle,0,0,0,1,0,0.0,0.0,1
+user5,Memoization,0,0,0,1,0,0.0,0.0,1
+user5,Minimax,0,1,0,8,1,12.5,29.7,1
+user5,OOP,0,0,0,1,0,0.0,0.0,1
+user5,Ordered Map,0,1,1,14,2,14.29,41.8,1
+user5,Queue,0,0,1,12,1,8.33,28.1,1
+user5,Random,0,1,0,6,1,16.67,44.7,1
+user5,Recursion,3,5,0,38,8,21.05,57.51,1
+user5,Rejection Sampling,0,0,0,2,0,0.0,0.0,1
+user5,Reservoir Sampling,0,0,0,2,0,0.0,0.0,1
+user5,Rolling Hash,0,0,2,4,2,50.0,54.6,0
+user5,Segment Tree,0,0,2,16,2,12.5,38.65,1
+user5,Sliding Window,0,2,2,27,4,14.81,45.25,1
+user5,Sort,5,12,2,76,19,25.0,59.63,1
+user5,Stack,4,5,3,64,12,18.75,53.18,1
+user5,String,15,25,15,221,55,24.89,47.96,1
+user5,Suffix Array,0,0,1,4,1,25.0,36.3,1
+user5,Topological Sort,0,0,0,6,0,0.0,0.0,1
+user5,Tree,12,21,4,156,37,23.72,59.03,1
+user5,Trie,0,3,1,21,4,19.05,47.72,1
+user5,Two Pointers,3,9,2,74,14,18.92,45.21,1
+user5,Union Find,0,4,3,37,7,18.92,51.46,1
